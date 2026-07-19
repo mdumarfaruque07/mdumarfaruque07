@@ -1,5 +1,5 @@
 # 💫 About Me:
-# 👋 About Me<br><br>💻 Computer Science Engineering Student passionate about building scalable and user-friendly web applications.<br><br>🔭 Currently building **Full Stack Projects** with JavaScript, Firebase and Node.js.<br><br>🌱 Learning **Java, DSA, React, Backend Development and Clean Architecture.**<br><br>🤝 Open to collaborating on **Open Source & Full Stack Projects.**<br><br>💬 Ask me about **HTML, CSS, JavaScript, Java, Firebase and GitHub.**<br><br>🎯 2026 Goal: Secure a Software Development Internship and contribute to impactful products.<br><br>⚡ Fun Fact: I love solving real-world problems through code.
+Me<br><br>💻 Computer Science Engineering Student passionate about building scalable and user-friendly web applications.<br><br>🔭 Currently building **Full Stack Projects** with JavaScript, Firebase and Node.js.<br><br>🌱 Learning **Java, DSA, React, Backend Development and Clean Architecture.**<br><br>🤝 Open to collaborating on **Open Source & Full Stack Projects.**<br><br>💬 Ask me about **HTML, CSS, JavaScript, Java, Firebase and GitHub.**<br><br>🎯 2026 Goal: Secure a Software Development Internship and contribute to impactful products.<br><br>⚡ Fun Fact: I love solving real-world problems through code.
 
 
 ## 🌐 Socials:
