@@ -1,0 +1,21 @@
+{
+  "username": "mdumarfaruque07",
+  "name": "MD Umar Faruque",
+  "accent": "#d7ff3c",
+  "roles": ["Computer science student", "full-stack development"],
+  "chips": ["@mdumarfaruque07", "open to collaboration"],
+  "headlines": ["I build software for real workflows.", "How much stock can a warehouse promise?", "What can a package label tell an inspector?"],
+  "about": "My logistics project tracks the stock a warehouse can reserve for an order. In Smart Legal Metrology, I work on a different question: how can a field officer check the fine print on a package?",
+  "now": "learning Java, data structures and backend design.",
+  "links": [
+    {"kind": "github", "label": "GitHub", "handle": "My repositories", "url": "https://github.com/mdumarfaruque07?tab=repositories"},
+    {"kind": "linkedin", "label": "LinkedIn", "handle": "MD Umar Faruque", "url": "https://www.linkedin.com/in/md-umar-9948a6292/"},
+    {"kind": "instagram", "label": "Instagram", "handle": "@core.umar", "url": "https://www.instagram.com/core.umar/"}
+  ],
+  "work_subtitle": "Logistics and package inspection",
+  "projects": [
+    {"repo": "Smart Logistics", "url": "https://github.com/mdumarfaruque07/Smart-Logistics-Delivery-Management-System", "description": "A Spring Boot API that tracks warehouse stock and reserves it for incoming orders.", "language": "Java", "language_color": "#b07219"},
+    {"repo": "Smart Legal Metrology", "url": "https://github.com/mdumarfaruque07/SIH26034-Smart-Legal-Metrology", "description": "Reads package labels and flags missing declarations for an officer to review.", "language": "JavaScript", "language_color": "#f1e05a"}
+  ],
+  "tools": ["java", "spring", "postgres", "js", "react", "nodejs", "firebase", "mysql"]
+}
